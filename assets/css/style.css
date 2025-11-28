@@ -1,0 +1,379 @@
+:root {
+    --bg: #f7f8fb;
+    --card: #ffffff;
+    --accent: #3b82f6;
+    --text: #111827;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Segoe UI, Roboto, Arial, sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.WaXudYlGFVfZYm2WB5lOnAHaE0?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem
+}
+
+.site-header {
+    background: var(--card);
+    border-bottom: 1px solid #e6e9ef
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    gap: 1rem
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.125rem
+}
+
+.site-nav {
+    margin-left: auto;
+    display: flex;
+    gap: 0.75rem
+}
+
+.site-nav a {
+    color: var(--text);
+    text-decoration: none;
+    padding: 0.5rem
+}
+
+.site-nav a[aria-current] {
+    font-weight: 600
+}
+
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    font-size: 1.25rem
+}
+
+.hero {
+    padding: 3rem 0;
+    background: linear-gradient(90deg, #c7d2fe 0%, #f7f8fb 100%);
+    border-radius: 16px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 24px rgba(59, 130, 246, 0.08);
+}
+
+.hero .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-content {
+    flex: 1 1 320px;
+    min-width: 280px;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: .5rem;
+}
+
+.hero-desc {
+    font-size: 1.2rem;
+    color: #374151;
+    margin-bottom: 1.5rem;
+}
+
+.hero-btn {
+    font-size: 1.1rem;
+    padding: .7rem 1.3rem;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+}
+
+.hero-image {
+    flex: 1 1 260px;
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.testimonials {
+    margin: 3rem 0 2rem 0;
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.testimonial-card {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(59, 130, 246, 0.07);
+    padding: 1.5rem 1.2rem;
+    font-size: 1.05rem;
+    color: #374151;
+    position: relative;
+}
+
+.testimonial-card:before {
+    content: "\201C";
+    font-size: 2.5rem;
+    color: var(--accent);
+    position: absolute;
+    left: 12px;
+    top: 8px;
+}
+
+.testimonial-author {
+    display: block;
+    margin-top: 1rem;
+    color: #6b7280;
+    font-size: .95rem;
+    font-style: italic;
+}
+
+@media (max-width:900px) {
+    .hero .container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .hero-image img {
+        max-width: 320px;
+    }
+}
+
+.hero h2 {
+    margin: 0 0 .5rem;
+    font-size: 1.75rem
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: .6rem 1rem;
+    border-radius: 6px;
+    text-decoration: none
+}
+
+.intro {
+    padding: 2rem 0
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem
+}
+
+.card {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, .04)
+}
+
+.site-footer {
+    padding: 1rem 0;
+    text-align: center;
+    color: #6b7280
+}
+
+.form {
+    display: grid;
+    gap: .5rem;
+    max-width: 560px
+}
+
+label {
+    font-size: .9rem
+}
+
+input,
+textarea {
+    padding: .5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px
+}
+
+.muted {
+    color: #6b7280;
+    font-size: .9rem
+}
+
+
+/* About page styles */
+
+.about-hero {
+    background: linear-gradient(90deg, #c7d2fe 0%, #f7f8fb 100%);
+    border-radius: 16px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 24px rgba(59, 130, 246, 0.08);
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+}
+
+.about-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: .5rem;
+}
+
+.about-subtitle {
+    font-size: 1.2rem;
+    color: #374151;
+    margin-bottom: 0;
+}
+
+.about-card {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.about-card-inner {
+    background: var(--card);
+    border-radius: 14px;
+    box-shadow: 0 2px 16px rgba(59, 130, 246, 0.07);
+    padding: 2rem 2rem 1.5rem 2rem;
+    max-width: 600px;
+    width: 100%;
+}
+
+.about-card-inner h3 {
+    margin-top: 0;
+    color: var(--accent);
+    font-size: 1.25rem;
+}
+
+.about-values {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.about-value {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    color: #374151;
+}
+
+.about-icon {
+    font-size: 2rem;
+    margin-bottom: .25rem;
+}
+
+@media (max-width:700px) {
+    .about-card-inner {
+        padding: 1rem;
+    }
+    .about-title {
+        font-size: 1.4rem;
+    }
+    .about-values {
+        gap: 1rem;
+    }
+}
+
+@media (max-width:700px) {
+    .site-nav {
+        position: absolute;
+        right: 1rem;
+        top: 68px;
+        background: var(--card);
+        flex-direction: column;
+        padding: .5rem;
+        border-radius: 6px;
+        display: none
+    }
+    .site-nav.open {
+        display: flex
+    }
+    .nav-toggle {
+        display: block;
+        margin-left: auto
+    }
+}
+
+
+/* Counselors page */
+
+.counselors-hero .lead {
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.counselor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.counselor-card {
+    background: var(--card);
+    padding: 1.25rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(16, 24, 40, 0.06);
+    text-align: center;
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.25rem;
+    background: linear-gradient(180deg, #eef2ff, #fff);
+    margin-bottom: .75rem;
+}
+
+.role {
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: .35rem;
+}
+
+.areas {
+    color: #374151;
+    font-size: .95rem;
+}
+
+@media (max-width:700px) {
+    .counselor-grid {
+        grid-template-columns: 1fr;
+    }
+}

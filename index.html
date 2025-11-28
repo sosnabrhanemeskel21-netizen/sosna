@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kokob Psychological Counseling</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="description" content="Kokob Psychological Counseling — support, therapy, and resources.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Kokob Psychological Counseling</h1>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false">☰</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="counselors.html">Counselors</a>
+        <a href="registration.html">Registration</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h2 class="hero-title">Compassionate Mental Health Support</h2>
+          <p class="hero-desc">Personalized counseling and practical resources to help you thrive.</p>
+          <a class="btn hero-btn" href="registration.html">Get Started</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Counseling" style="max-width:100%;border-radius:16px;box-shadow:0 4px 24px rgba(59,130,246,0.08);">
+        </div>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h3 class="section-title">What We Offer</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Individual Counseling</h4>
+          <p>One-to-one sessions tailored to your needs.</p>
+        </article>
+        <article class="card">
+          <h4>Group Therapy</h4>
+          <p>Peer-supported groups led by licensed counselors.</p>
+        </article>
+        <article class="card">
+          <h4>Resources</h4>
+          <p>Self-help tools, articles, and referrals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials container">
+      <h3 class="section-title">What Our Clients Say</h3>
+      <div class="testimonial-cards">
+        <div class="testimonial-card">
+          <p>“Kokob Counseling helped me find hope and strength during a tough time. The team truly cares.”</p>
+          <span class="testimonial-author">— S. Ahmed</span>
+        </div>
+        <div class="testimonial-card">
+          <p>“The group therapy sessions were life-changing. I felt heard and supported.”</p>
+          <span class="testimonial-author">— M. Tesfaye</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Kokob Psychological Counseling</p>
+      <p><a href="contact.html">Contact Us</a> • <a href="resources.html">Resources</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('nav-toggle');
+      const nav = document.getElementById('site-nav');
+      toggle.addEventListener('click', function () {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+      });
+    })();
+  </script>
+</body>
+</html>
